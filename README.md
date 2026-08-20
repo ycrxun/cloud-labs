@@ -1,3 +1,5 @@
+
+
 # cloud-labs
 
 ## getting and started
@@ -9,6 +11,7 @@ $ ls
 cloud-labs.sh  consul  cratedb  fathom  gitea  jaeger  portainer  README.md  rethinkdb  seafile  statup  tidb  traefik  trickster
 
 $ ./cloud-labs.sh traefik v2
+$ ./cloud-labs.sh portainer
 
 ```
 
